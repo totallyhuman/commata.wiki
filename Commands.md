@@ -13,7 +13,7 @@ The items popped are listed in the order they are popped.
 |`-`|`num1, num2`|push `num1 - num2`|
 |`×`|`num1, num2`<br>`str, int`|push `num1 * num2`<br>push `str` repeated `int` times.|
 |`÷`|`num1, num2`|push `num1 / num2`|
-|`%`|`num1, num2`<br>`str`|push `num1 % num2`|
+|`%`|`num1, num2`<br>`str, x`|push `num1 % num2`<br>push `str` formatted with `x` (using Python's `%` formatting)|
 |`*`|`num1, num2`|push `num1 ^ num2`|
 |`√`|`num`|push the square root of `num`|
 |`↓`|`x`|print `x`|
