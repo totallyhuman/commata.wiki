@@ -39,3 +39,7 @@ The items popped are listed in the order they are popped.
 |`<`|`x, y`|push `x < y`|
 |`>`|`x, y`|push `x > y`|
 |`=`|`x, y`|push `x == y`|
+|`≤`|`x, y`|push `x <= y`|
+|`≥`|`x, y`|push `x >= y`|
+|`⇆`|`x, y`|push `x` and push `y`|
+|`↔`||reverse the stack|
