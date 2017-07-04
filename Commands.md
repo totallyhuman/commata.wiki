@@ -9,18 +9,18 @@ The items popped are listed in the order they are popped.
 
 |Command|Items popped|Description|
 |:---:|:---:|:---|
-|`+`|`num1, num2`<br>`str1, str2`|push `num1 + num2`<br>push the concatenation of `str1` and `str2`|
-|`-`|`num1, num2`|push `num1 - num2`|
-|`×`|`num1, num2`<br>`str, int`|push `num1 * num2`<br>push `str` repeated `int` times.|
-|`÷`|`num1, num2`|push `num1 / num2`|
-|`%`|`num1, num2`<br>`str, x`|push `num1 % num2`<br>push `str` formatted with `x` (using Python's `%` formatting)|
-|`*`|`num1, num2`|push `num1 ^ num2`|
+|`+`|`num1, num2`<br>`str1, str2`|push `num2 + num1`<br>push the concatenation of `str2` and `str1`|
+|`-`|`num1, num2`|push `num2 - num1`|
+|`×`|`num1, num2`<br>`str, int` or `int, str`|push `num2 * num1`<br>push `str` repeated `int` times.|
+|`÷`|`num1, num2`|push `num2 / num1`|
+|`%`|`num1, num2`<br>`x, str`|push `num2 % num1`<br>push `str` formatted with `x` (using Python's `%` formatting)|
+|`*`|`num1, num2`|push `num2 ^ num1` (exponentiation)|
 |`√`|`num`|push the square root of `num`|
 |`↓`|`x`|print `x`|
 |`↑`|`x`|do nothing|
 |`¬`|`x`|push the negation of `x` (logical NOT)|
-|`∧`|`x, y`|push `x and y` (logical AND)|
-|`∨`|`x, y`|push `x or y` (logical OR)|
+|`∧`|`x, y`|push `y and x` (logical AND)|
+|`∨`|`x, y`|push `y or x` (logical OR)|
 |`i`|`x`|convert `x` to an integer and push it|
 |`f`|`x`|convert `x` to a float and push it|
 |`s`|`x`|convert `x` to a string and push it|
@@ -29,18 +29,18 @@ The items popped are listed in the order they are popped.
 |`⊢`|`str, int`|push `str[int:]`|
 |`⊣`|`str, int`|push `str[:int]`|
 |`⟛`|`str, int`|push `str[::int]`|
-|`&`|`int1, int2`|push `int & int` (bitwise AND)|
-|`\|`|`int1, int2`|push `int \| int` (bitwise OR)|
-|`^`|`int1, int2`|push `int ^ int` (bitwise XOR)|
+|`&`|`int1, int2`|push `int2 & int1` (bitwise AND)|
+|`\|`|`int1, int2`|push `int2 \| int1` (bitwise OR)|
+|`^`|`int1, int2`|push `int2 ^ int1` (bitwise XOR)|
 |`~`|`int`|push `~ int` (bitwise NOT)|
-|`«`|`int1, int2`|push `int1 << int2` (bit left shift)|
-|`»`|`int1, int2`|push `int1 >> int2` (bit right shift)|
+|`«`|`int1, int2`|push `int2 << int1` (bit left shift)|
+|`»`|`int1, int2`|push `int2 >> int1` (bit right shift)|
 |`:`|`x`|push `x` twice|
-|`<`|`x, y`|push `x < y`|
-|`>`|`x, y`|push `x > y`|
-|`=`|`x, y`|push `x == y`|
-|`≤`|`x, y`|push `x <= y`|
-|`≥`|`x, y`|push `x >= y`|
+|`<`|`x, y`|push `y < x`|
+|`>`|`x, y`|push `y > x`|
+|`=`|`x, y`|push `y == x`|
+|`≤`|`x, y`|push `y <= x`|
+|`≥`|`x, y`|push `y >= x`|
 |`⇆`|`x, y`|push `x` and push `y`|
 |`↔`||reverse the stack|
 |`#`|whole stack|sums the elements of the stacl|
