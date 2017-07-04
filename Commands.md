@@ -26,9 +26,15 @@ The items popped are listed in the order they are popped.
 |`s`|`x`|convert `x` to a string and push it|
 |`c`|`int`|convert `int` to its ASCII character and push it|
 |`o`|`char`|convert `char` to its ASCII number and push it|
+<<<<<<< HEAD
 |`⊢`|`str, int`|push `str[int:]`|
 |`⊣`|`str, int`|push `str[:int]`|
 |`⟛`|`str, int`|push `str[::int]`|
+=======
+|`⊢`|`int, str`|push `str[int:]`|
+|`⊣`|`int, str`|push `str[:int]`|
+|`⟛`|`int, str`|push `str[::int]`|
+>>>>>>> 7654b07a85ccb7a60b2a8e5d2630e5c515ac3b1f
 |`&`|`int1, int2`|push `int2 & int1` (bitwise AND)|
 |`\|`|`int1, int2`|push `int2 \| int1` (bitwise OR)|
 |`^`|`int1, int2`|push `int2 ^ int1` (bitwise XOR)|
