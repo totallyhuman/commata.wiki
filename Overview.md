@@ -6,7 +6,7 @@ Literals are immediately pushed to the stack.
 
 ### Strings
 
-Strings are denoted with double quotes around them.
+Strings are denoted with double quotes `"` around them.
 
 Examples:
 
@@ -15,7 +15,7 @@ Examples:
 
 ### Characters
 
-Characters are denoted with a single quote before them.
+Characters are denoted with a single quote `'` before them.
 
 Examples:
 
