@@ -24,19 +24,19 @@ Examples:
 
 ### Integers
 
-Integers are made up of solely digits.
+Integers are made up of digits `0-9` and possibly a starting hyphen `-`.
 
 Examples:
 
     42
-    3267
+    -3267
 
 ### Floats
 
-Floats (floating-point numbers) are made up of solely digits and one period `.`.
+Floats (floating-point numbers) are made up of digits `0-9`, a period `.` and possibly a starting hyphen `-`.
 
     4.2
-    3.14
+    -3.14
 
 ## Commands
 
