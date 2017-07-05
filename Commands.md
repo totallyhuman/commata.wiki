@@ -43,4 +43,6 @@ The items popped are listed in the order they are popped.
 |`≥`|`x, y`|push `y >= x`|
 |`⇆`|`x, y`|push `x` and push `y`|
 |`↔`||reverse the stack|
-|`#`|whole stack|sums the elements of the stacl|
+|`↻`|`x`|push `x` to the bottom of the stack|
+|`↺`|`x` from the bottom|push `x`|
+|`#`|whole stack|sums the elements of the stack|
