@@ -41,8 +41,11 @@ The items popped are listed in the order they are popped.
 |`=`|`x, y`|push `y == x`|
 |`≤`|`x, y`|push `y <= x`|
 |`≥`|`x, y`|push `y >= x`|
+|`•`|`int` and `x` from index `int`|push `x`|
 |`⇆`|`x, y`|push `x` and push `y`|
 |`↔`||reverse the stack|
 |`↻`|`x`|push `x` to the bottom of the stack|
 |`↺`|`x` from the bottom|push `x`|
-|`#`|whole stack|sums the elements of the stack|
+|`⫰`|whole stack|push the minimum element of the stack|
+|`⫯`|whole stack|push the maximum element of the stack|
+|`#`|whole stack|push the sum of the elements of the stack|
