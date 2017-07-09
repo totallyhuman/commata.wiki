@@ -41,7 +41,9 @@ The items popped are listed in the order they are popped.
 |`=`|`x, y`|push `y == x`|
 |`≤`|`x, y`|push `y <= x`|
 |`≥`|`x, y`|push `y >= x`|
-|`•`|`int` and `x` from index `int`|push `x`|
+|`±`|`num`|push 1 if `num` is positive, 0 if `num` equals 0 or -1 if `num` is negative|
+|`\|`|`num`|push the absolute value of `num`|
+|`p`|`num`|push whether `num` is prime|
 |`⇆`|`x, y`|push `x` and push `y`|
 |`↔`||reverse the stack|
 |`↻`|`x`|push `x` to the bottom of the stack|
@@ -49,3 +51,4 @@ The items popped are listed in the order they are popped.
 |`⫰`|whole stack|push the minimum element of the stack|
 |`⫯`|whole stack|push the maximum element of the stack|
 |`#`|whole stack|push the sum of the elements of the stack|
+|`⨳`|whole stack|push the product of the elements of the stack|
